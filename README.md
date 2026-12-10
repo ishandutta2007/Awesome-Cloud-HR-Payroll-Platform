@@ -3,12 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sindresorhus/awesome"><img src="https://img.shields.io/badge/Awesome-Cloud%20HR%20%26%20Payroll-blueviolet?style=flat-square&logo=github" alt="Awesome" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=fortthe-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-Cloud%20HR%20%26%20Payroll-blueviolet?style=flat-square&logo=github" alt="Awesome" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform?style=flat-square&color=gold" alt="GitHub Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform?style=flat-square&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform?style=flat-square&color=orange" alt="GitHub Issues" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform?style=flat-square&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-HR-Payroll-Platform/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🚀 Awesome Cloud HR & Payroll Platform
@@ -93,6 +95,17 @@ Self-hosted, open-source HRIS, payroll, and time-tracking platforms—**sorted b
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request or Issue to suggest new Cloud HR, Payroll, PEO, or Open-Source HRIS tools, update pricing/valuation data, or fix broken links.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud HR & Payroll Platform**! 🙏 If you find this directory helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updated pricing
+- 📢 **Sharing** it with your HR, Finance, and Engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-HR-Payroll-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-HR-Payroll-Platform&type=date&legend=top-left)
 
 ## 📄 License
 
